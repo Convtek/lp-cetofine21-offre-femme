@@ -20,3 +20,12 @@ npm run build
 puis copier le contenu de `dist/` ici sans écraser `README.md`, `.nojekyll`, `CNAME` ni `robots.txt`.
 Ensuite commit et push sur `main`, puis repasser la recette sur https://lp.cetofine.com/.
 Ne jamais supprimer `CNAME` : le domaine sauterait et la page ne répondrait plus.
+
+## Sous-dossier `rdv-minceur/` : LP bilan minceur offert (prise de rendez-vous)
+
+Servie sur **https://lp.cetofine.com/rdv-minceur/** (mise en ligne le 2026-12-18). Calendly du client intégré
+dans la fenêtre "Je réserve" (`calendly.com/bilan-minceur-cetofine21/gratuit`). Sources : `05-Exports/cetofine21-lead-bilan`.
+Ne jamais publier cette page sous `/bilan-minceur/` : le client a déjà une autre LP à ce nom.
+
+Pour republier : `npm run build` dans `05-Exports/cetofine21-lead-bilan`, puis remplacer le contenu de `rdv-minceur/`
+par celui de `dist/`, **sans** `CNAME` ni `robots.txt` (ceux de la racine suffisent). Ne rien toucher à la racine.
